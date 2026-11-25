@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oxford 3000, 5000 va Phrase List — oʻzbekcha tarjima</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Source+Sans+3:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#fff;--ink:#23272b;--muted:#5d6470;--line:#e2dfd7;
+  --accent:#1f5b48;--accent-ink:#fff;--tint:#edf2ee;--shadow:rgba(35,39,43,.09);
+  --ease:cubic-bezier(.25,.8,.25,1);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#15181b;--surface:#1d2125;--ink:#ecebe6;--muted:#a2a8b0;--line:#30363c;--accent:#6fc2a0;--accent-ink:#0f241b;--tint:#1c2a25;--shadow:rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#15181b;--surface:#1d2125;--ink:#ecebe6;--muted:#a2a8b0;--line:#30363c;--accent:#6fc2a0;--accent-ink:#0f241b;--tint:#1c2a25;--shadow:rgba(0,0,0,.4);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 120px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 "Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:40}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;line-height:1.2;margin:0;letter-spacing:-.01em;font-weight:600}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+h2{font-size:clamp(26px,4vw,34px);margin-bottom:10px}
+.lead{color:var(--muted);max-width:62ch;margin:0 0 30px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+a{color:inherit}
+
+/* nav */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding-top:10px;padding-bottom:10px}
+.brand{font:600 18px "Source Serif 4",Georgia,serif;text-decoration:none;margin-right:auto}
+.nav{display:flex;gap:4px;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.nav a{padding:6px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px;white-space:nowrap;transition:color .3s var(--ease),background-color .3s var(--ease)}
+.nav a:hover{color:var(--ink);background:var(--tint)}
+@media(max-width:640px){.brand{width:100%}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:10px;background:var(--accent);color:var(--accent-ink);font:600 16px "Source Sans 3",sans-serif;text-decoration:none;border:1px solid var(--accent);cursor:pointer;transition:background-color .35s var(--ease),border-color .35s var(--ease),transform .35s var(--ease),box-shadow .35s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px -10px var(--accent)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--accent);background:var(--tint);box-shadow:none}
+.row-btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* hero */
+.hero{padding:56px 0 48px}
+.hero-grid{display:grid;gap:40px;align-items:center}
+@media(min-width:880px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+h1{font-size:clamp(32px,5.6vw,50px);margin-bottom:18px}
+.hero p{color:var(--muted);font-size:18px;max-width:54ch;margin:0 0 28px}
+.mini{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mini-h,.mini-r{display:grid;grid-template-columns:1fr 1fr}
+.mini-h{font:600 14px "Source Sans 3",sans-serif;color:var(--muted);background:var(--tint);border-bottom:1px solid var(--line)}
+.mini-h div,.mini-r div{padding:12px 18px}
+.mini-h div+div,.mini-r div+div{border-left:1px solid var(--line)}
+.mini-r{border-bottom:1px solid var(--line);transition:background-color .3s var(--ease)}
+.mini-r:hover{background:var(--tint)}
+.mini-r:last-of-type{border-bottom:0}
+.mini-r i{font-style:italic;color:var(--muted);font-size:14px;margin-left:6px}
+.mini small{display:block;padding:10px 18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+
+/* cards */
+.cards{display:grid;gap:20px}
+@media(min-width:820px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s var(--ease)}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px var(--shadow);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.card h3{font-size:24px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.meta li{font-size:14px;font-weight:500;padding:3px 11px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.price{font:700 28px "Source Serif 4",Georgia,serif;margin-top:auto;padding-top:6px}
+.card .btn{width:100%}
+.bundle{margin-top:20px;border:1px solid var(--line);background:var(--tint);border-radius:14px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+.bundle h3{font-size:22px}
+.bundle p{margin:2px 0 0;color:var(--muted);font-size:16px}
+.bundle .big{font:700 28px "Source Serif 4",Georgia,serif}
+
+/* viewer */
+.vw{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:18px}
+.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px;background:var(--bg);max-width:100%;overflow-x:auto}
+.seg button{border:0;background:transparent;color:var(--muted);font:500 15px "Source Sans 3",sans-serif;padding:8px 14px;border-radius:8px;cursor:pointer;white-space:nowrap;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.seg button:hover{color:var(--ink);background:var(--tint)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.pg-nav{display:flex;gap:10px;align-items:center}
+.pages{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:900px){.pages{grid-template-columns:1fr 1fr}.pg-nav{display:none}}
+.sheet{display:none;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:22px 22px 14px;box-shadow:0 10px 24px -20px var(--shadow);min-width:0}
+.sheet.on{display:block}
+@media(min-width:900px){.sheet{display:block}}
+.badge{display:inline-block;font:600 13px "Source Sans 3",sans-serif;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:2px 10px;margin-bottom:12px}
+.run{font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:14px}
+.sheet h4{font:600 22px "Source Serif 4",Georgia,serif;margin:0 0 4px}
+.sheet .sub{font-size:14px;color:var(--muted);margin:0 0 14px;line-height:1.5}
+.lvl{font:700 15px "Source Serif 4",Georgia,serif;color:var(--accent);margin:12px 0 6px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15.5px}
+th{font:600 13px "Source Sans 3",sans-serif;color:var(--muted);text-align:left;padding:6px 8px;border-bottom:1px solid var(--ink)}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.45;overflow-wrap:anywhere;transition:background-color .3s var(--ease)}
+tr:hover td{background:var(--tint)}
+td i{color:var(--muted);font-size:13.5px;margin-left:5px}
+td+td,th+th{border-left:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding-top:10px}
+.note{font-size:14px;color:var(--muted);margin:14px 0 0}
+
+/* modal */
+dialog{border:1px solid var(--line);border-radius:16px;padding:0;background:var(--bg);color:var(--ink);width:min(1080px,calc(100% - 24px));max-height:calc(100% - 24px)}
+dialog[open]{animation:in .4s var(--ease)}
+dialog::backdrop{background:rgba(20,24,27,.55)}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}
+.dh h3{font-size:19px}
+.x{border:1px solid var(--line);background:var(--surface);color:var(--ink);width:40px;height:40px;border-radius:10px;font-size:20px;cursor:pointer;transition:border-color .3s var(--ease),background-color .3s var(--ease)}
+.x:hover{border-color:var(--accent);background:var(--tint)}
+.db{padding:18px 20px 8px}
+.df{padding:8px 20px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.df span{color:var(--muted);font-size:15px}
+
+/* trust + faq */
+.trust{display:grid;gap:20px}
+@media(min-width:780px){.trust{grid-template-columns:repeat(3,1fr)}}
+.trust div{border-top:2px solid var(--accent);padding-top:14px}
+.trust b{display:block;font:600 19px "Source Serif 4",Georgia,serif;margin-bottom:6px}
+.trust span{color:var(--muted)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:600;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;transition:color .3s var(--ease)}
+.faq summary:hover{color:var(--accent)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--accent);line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 18px;color:var(--muted);max-width:66ch}
+footer{padding:32px 0 56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer p{margin:0 0 6px;max-width:72ch}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}html{scroll-behavior:auto}}
+
+/* mualliflik eslatmasi */
+.copyn{margin-top:28px;border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--tint);border-radius:12px;padding:20px 24px;max-width:860px}
+.copyn b{display:block;font:600 12px "Inter",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.copyn p{margin:0;font:500 17px/1.65 "Source Serif 4",Georgia,serif;color:var(--ink)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Oxford · oʻzbekcha tarjima</a>
+    <nav class="nav" aria-label="Bo‘limlar">
+      <a href="#materiallar">Materiallar</a>
+      <a href="#namuna">Namuna</a>
+      <a href="#ishonch">Ishonch</a>
+      <a href="#faq">Savol-javob</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Oxford ro‘yxatlari: har bir so‘z yonida o‘zbekcha tarjima</h1>
+      <p>Asl Oxford 3000, 5000 va Phrase List ro‘yxatlarida faqat inglizcha so‘z va iboralar bor. Bu materiallarda har bir yozuv yonida tayyor o‘zbekcha tarjima berilgan. Sotib olishdan oldin 2 betlik namunani shu sahifaning o‘zida o‘qib ko‘rishingiz mumkin.</p>
+      <div class="row-btns">
+        <a class="btn" href="#namuna">2 betlik namunani ko‘rish</a>
+        <a class="btn ghost" href="#materiallar">Materiallar va narxlar</a>
+      </div>
+    </div>
+    <div class="mini" aria-label="Asl ro‘yxat va tarjima solishtirilgan">
+      <div class="mini-h"><div>Asl Oxford ro‘yxati</div><div>Bu materialda</div></div>
+      <div class="mini-r"><div>advice <i>n.</i></div><div>maslahat</div></div>
+      <div class="mini-r"><div>deadline <i>n.</i></div><div>oxirgi muddat</div></div>
+      <div class="mini-r"><div>get used to sth</div><div>biror narsaga oʻrganib qolmoq</div></div>
+      <div class="mini-r"><div>resilience <i>n.</i></div><div>chidamlilik; tiklanish qobiliyati</div></div>
+      <small>Ko‘p ma’noli so‘zlarda ma’nolar nuqtali vergul bilan ajratilgan.</small>
+    </div>
+  </div>
+</section>
+
+<section id="materiallar" style="padding-top:24px">
+  <div class="wrap">
+    <h2>Uchta PDF material</h2>
+    <p class="lead">Birini yoki uchalasini birga oling. Har bir materialning 1-bet va 2-bet namunasi pastda ochiq.</p>
+    <div class="cards">
+      <article class="card" data-key="1">
+        <h3>Oxford 3000</h3>
+        <ul class="meta"><li>A1–B2</li><li>3000 ta so‘z</li><li>27 bet</li></ul>
+        <p>Eng muhim 3000 ta so‘z: nutq qismi va o‘zbekcha tarjimasi bilan, CEFR darajalari bo‘yicha.</p>
+        <div class="price" data-price="1"></div>
+        <button class="btn ghost" type="button" data-open="1">Namuna ko‘rish (2 bet)</button>
+        <a class="btn buy" target="_blank" rel="noopener">Sotib olish / Adminga yozish</a>
+      </article>
+      <article class="card" data-key="2">
+        <h3>Oxford 5000</h3>
+        <ul class="meta"><li>B2–C1</li><li>+2000 ta so‘z</li><li>17 bet</li></ul>
+        <p>Oxford 3000 ustiga qo‘shilgan 2000 ta yuqori daraja so‘zi: IELTS, universitet va ish uchun.</p>
+        <div class="price" data-price="2"></div>
+        <button class="btn ghost" type="button" data-open="2">Namuna ko‘rish (2 bet)</button>
+        <a class="btn buy" target="_blank" rel="noopener">Sotib olish / Adminga yozish</a>
+      </article>
+      <article class="card" data-key="3">
+        <h3>Oxford Phrase List</h3>
+        <ul class="meta"><li>A1–C1</li><li>750 ta ibora</li><li>10 bet</li></ul>
+        <p>Idioma, frazali fe’l va mustahkam birikmalar tarjimasi bilan; sb/sth belgilari tushuntirilgan.</p>
+        <div class="price" data-price="3"></div>
+        <button class="btn ghost" type="button" data-open="3">Namuna ko‘rish (2 bet)</button>
+        <a class="btn buy" target="_blank" rel="noopener">Sotib olish / Adminga yozish</a>
+      </article>
+    </div>
+    <div class="bundle" data-key="all">
+      <div><h3>Uchalasi birga</h3><p>Oxford 3000, Oxford 5000 va Phrase List bitta to‘plamda.</p></div>
+      <div class="big" data-price="all"></div>
+      <a class="btn buy" target="_blank" rel="noopener">To‘plamni olish</a>
+    </div>
+  </div>
+</section>
+
+<section id="namuna" style="padding-top:24px">
+  <div class="wrap">
+    <h2>Namuna: haqiqiy sahifalar tartibida</h2>
+    <p class="lead">Materialni tanlang va 1-bet bilan 2-betni o‘qing. Sahifalar PDF dagi tartibda: ustunlar, darajalar va belgilar bir xil.</p>
+    <div id="inline"></div>
+  </div>
+</section>
+
+<section id="ishonch" style="padding-top:24px">
+  <div class="wrap">
+    <h2>Nega bu materiallarga ishonish mumkin</h2>
+    <div class="trust" style="margin-top:24px">
+      <div><b>Ro‘yxat o‘zgarmagan</b><span>Inglizcha so‘zlar, tartibi, turkumlari va darajalari Oxford University Press faylidagidek.</span></div>
+      <div><b>Ma’nolar ajratilgan</b><span>Ko‘p ma’noli so‘zlarda har bir ma’no nuqtali vergul bilan alohida yozilgan.</span></div>
+      <div><b>Muallifning o‘z tarjimasi</b><span>Tarjimani muallif o‘zi yozib chiqqan va tuzatilgan nashr sifatida tayyorlagan.</span></div>
+    </div>
+    <aside class="copyn" role="note" aria-label="Mualliflik va ilm odobi">
+      <b>Mualliflik va ilm odobi</b>
+      <p>Ushbu o‘zbekcha tarjimalar muallifi — Raximov Alisher. Materialni soxtalashtirish, o‘zgartirib yoki ruxsatsiz tarqatish mumkin emas. Ilmni halol yo‘l bilan olish va muallifning haqiga rioya qilish — ham dunyoviy qoidaning, ham islomiy odobning talabidir.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:24px">
+  <div class="wrap faq">
+    <h2>Savol-javob</h2>
+    <details><summary>Fayllar qanday formatda beriladi?</summary><p>PDF formatida. Telefon, planshet va kompyuterda ochiladi, xohlasangiz chop etib ham olasiz.</p></details>
+    <details><summary>To‘lovdan keyin fayllarni qanday olaman?</summary><p>«Sotib olish» tugmasini bosing: Telegramda adminga tayyor xabar ochiladi. To‘lov qilgach, admin fayl(lar)ni shu chatning o‘ziga yuboradi.</p></details>
+    <details><summary>Bu materiallar kimga foydali?</summary><p>Ingliz tilini A1 dan C1 gacha o‘rganayotganlarga, IELTS yoki CEFR imtihoniga tayyorlanayotganlarga va o‘quvchilariga so‘z ro‘yxati beradigan o‘qituvchilarga.</p></details>
+    <details><summary>Qaysi materialdan boshlash kerak?</summary><p>Boshlovchilar va o‘rta daraja uchun Oxford 3000. Keyin Oxford 5000 yuqori darajani qo‘shadi. Phrase List so‘zlarni iboralar bilan birga o‘rganishga yordam beradi.</p></details>
+    <details><summary>Oxford ro‘yxatining o‘zi sotiladimi?</summary><p>Yo‘q. Sotiladigan narsa: o‘zbekcha tarjimalar. Inglizcha ro‘yxat (so‘zlar, tartib, turkum, daraja) © Oxford University Press.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Oxford 3000™, Oxford 5000™ va Oxford Phrase List™ — Oxford University Press belgilari. Inglizcha ro‘yxat © Oxford University Press.</p>
+    <p>O‘zbekcha tarjimalari muallifniki.</p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgt">
+  <div class="dh"><h3 id="dlgt">Namuna ko‘rinishi</h3><button class="x" type="button" id="dx" aria-label="Yopish">×</button></div>
+  <div class="db" id="dbody"></div>
+  <div class="df"><span id="dprice"></span><a class="btn buy" id="dbuy" target="_blank" rel="noopener">Sotib olish / Adminga yozish</a></div>
+</dialog>
+
+<script>
+/* ===== Shu yerni o‘zgartiring ===== */
+var CONFIG = {
+  admin: "allsher_7",
+  prices: { "1": "15 000 soʻm", "2": "15 000 soʻm", "3": "15 000 soʻm", "all": "30 000 soʻm" }
+};
+/* ================================== */
+var NAMES = { "1": "Oxford 3000 — oʻzbekcha tarjima", "2": "Oxford 5000 — oʻzbekcha tarjima", "3": "Oxford Phrase List — oʻzbekcha tarjima", "all": "Uchala material (Oxford 3000 + Oxford 5000 + Phrase List)" };
+var DATA = {
+ "1": { tab: "Oxford 3000", t: "The Oxford 3000™ by CEFR level", sub: "Oʻzbekcha tarjima (tuzatilgan nashr) — A1 dan B2 gacha eng muhim 3000 ta soʻz", total: 27, c1: "Inglizcha (Oxford)", pages: [
+  { lvl: "A1", rows: [["about","prep., adv.","haqida; taxminan"],["above","prep., adv.","yuqorida; ustida"],["across","prep., adv.","narigi tomonda; boʻylab"],["action","n.","harakat; amal"],["activity","n.","faoliyat; mashgʻulot"],["address","n.","manzil"],["advice","n.","maslahat"],["afraid","adj.","qoʻrqqan"],["afternoon","n.","tushdan keyin"],["again","adv.","yana; qaytadan"],["agree","v.","rozi boʻlmoq; kelishmoq"],["airport","n.","aeroport"],["amazing","adj.","ajoyib; hayratlanarli"],["angry","adj.","jahldor; gʻazablangan"],["answer","n., v.","javob; javob bermoq"],["apartment","n.","kvartira"]] },
+  { lvl: "A1", rows: [["box","n.","quti"],["bread","n.","non"],["break","v., n.","sindirmoq; tanaffus"],["breakfast","n.","nonushta"],["bring","v.","olib kelmoq"],["brother","n.","aka; uka"],["build","v.","qurmoq"],["business","n.","biznes; tadbirkorlik"],["busy","adj.","band"],["buy","v.","sotib olmoq"],["cafe","n.","kafe"],["call","v., n.","chaqirmoq; qoʻngʻiroq"],["career","n.","kasb; martaba"],["change","v., n.","oʻzgartirmoq; oʻzgarish"],["cheap","adj.","arzon"],["choose","v.","tanlamoq"]] } ] },
+ "2": { tab: "Oxford 5000", t: "The Oxford 5000™ by CEFR level", sub: "Oʻzbekcha tarjima — B2 va C1 darajadagi qoʻshimcha 2000 ta soʻz (Oxford 3000 ustiga qoʻshilgan qism)", total: 17, c1: "Inglizcha (Oxford)", pages: [
+  { lvl: "B2", rows: [["absorb","v.","shimmoq; soʻrib olmoq"],["abstract","adj.","mavhum"],["accent","n.","talaffuz; urgʻu; aksent"],["accidentally","adv.","tasodifan"],["accomplish","v.","bajarmoq; amalga oshirmoq"],["accountant","n.","buxgalter"],["accuracy","n.","aniqlik"],["adequate","adj.","yetarli; mos"],["adjust","v.","sozlamoq; moslashtirmoq"],["affordable","adj.","hamyonbop; arzon"],["agriculture","n.","qishloq xoʻjaligi"],["ambulance","n.","tez yordam mashinasi"],["anxiety","n.","xavotir; tashvish"],["apology","n.","uzr"],["auction","n.","kim oshdi savdosi; auksion"],["awareness","n.","xabardorlik; anglash"]] },
+  { lvl: "B2", rows: [["clinic","n.","klinika; poliklinika"],["coincidence","n.","tasodif"],["colourful","adj.","rang-barang"],["comedian","n.","komik; komediyachi"],["comprehensive","adj.","keng qamrovli; toʻliq"],["compulsory","adj.","majburiy"],["concrete","adj., n.","aniq; beton"],["consequently","adv.","natijada; shu sababli"],["controversial","adj.","munozarali; bahsli"],["convenience","n.","qulaylik"],["cope","v.","uddalamoq; bardosh bermoq"],["craft","n.","hunar; kasb; mahorat"],["creativity","n.","ijodkorlik"],["curious","adj.","qiziquvchan"],["curriculum","n.","oʻquv dasturi"],["deadline","n.","oxirgi muddat"]] } ] },
+ "3": { tab: "Phrase List", t: "The Oxford Phrase List™", sub: "Oʻzbekcha tarjima — A1 dan C1 gacha 750 ta keng tarqalgan ibora. sb = somebody (kimdir), sth = something (nimadir).", total: 10, c1: "Ibora (Oxford)", pages: [
+  { lvl: "A1", rows: [["a few minutes","","bir necha daqiqa"],["a good idea","","yaxshi fikr"],["agree with sb","","kimdir bilan rozi boʻlmoq"],["a lot of sth","","koʻp miqdorda biror narsa"],["all over the world","","butun dunyo boʻylab"],["ask for sth","","biror narsani soʻramoq"],["at the moment","","hozir; shu paytda"],["be going to do sth","","biror narsa qilmoqchi boʻlmoq"],["best friend","","eng yaqin doʻst"],["come into sth","","biror joyga kirmoq"],["He came into the room.","","U xonaga kirdi."],["for example","","masalan"],["get married","","turmush qurmoq; uylanmoq"],["get off the bus","","avtobusdan tushmoq"],["get up","","turmoq (uyqudan)"],["good at sth","","biror narsada kuchli; yaxshi uddalaydigan"]] },
+  { lvl: "A1", rows: [["Good morning","","Xayrli tong"],["go out","","tashqariga chiqmoq; sayrga chiqmoq"],["grow up","","voyaga yetmoq; ulgʻaymoq"],["Guess what…","","Bilasizmi nima…"],["have fun","","maza qilmoq; vaqtni yaxshi oʻtkazmoq"],["How are you?","","Ahvollaringiz qalay?"],["in my opinion","","mening fikrimcha"],["in front of","","oldida"],["It takes…","","… vaqt ketadi"],["last year","","oʻtgan yil"],["listen to sb/sth","","kimdir/nimadir(ni) tinglamoq"],["look for sb/sth","","kimdir/nimadir(ni) izlamoq"],["No problem","","Muammo yoʻq; hechqisi yoʻq"],["of course","","albatta"],["once a week","","haftasiga bir marta"],["pay for sth","","biror narsa uchun toʻlamoq"]] } ] }
+};
+
+function buyHref(k) {
+  var m = "Assalomu alaykum! Men «" + NAMES[k] + "» PDF materialini sotib olmoqchiman. Narxi: " + CONFIG.prices[k] + ". To‘lov haqida ma’lumot bera olasizmi?";
+  return "https://t.me/" + CONFIG.admin + "?text=" + encodeURIComponent(m);
+}
+function sheet(d, i) {
+  var p = d.pages[i], n = i + 1, h = "";
+  h += '<div class="sheet' + (i === 0 ? " on" : "") + '" data-p="' + i + '">';
+  h += '<span class="badge">' + n + '-bet (Namuna)</span>';
+  h += '<div class="run">' + d.t + ' — oʻzbekcha tarjima</div>';
+  if (i === 0) h += '<h4>' + d.t + '</h4><p class="sub">' + d.sub + '</p>';
+  h += '<div class="lvl">' + p.lvl + '</div><table><thead><tr><th>' + d.c1 + '</th><th>Oʻzbekcha tarjima</th></tr></thead><tbody>';
+  p.rows.forEach(function (r) { h += '<tr><td>' + r[0] + (r[1] ? '<i>' + r[1] + '</i>' : '') + '</td><td>' + r[2] + '</td></tr>'; });
+  h += '</tbody></table><div class="foot"><span>Namuna: ' + n + '-bet</span><span>jami ' + d.total + ' bet</span></div></div>';
+  return h;
+}
+function mount(el, key, page) {
+  var d = DATA[key], h = '<div class="vw"><div class="bar"><div class="seg" role="group" aria-label="Material">';
+  ["1", "2", "3"].forEach(function (k) { h += '<button type="button" data-m="' + k + '" aria-pressed="' + (k === key) + '">' + DATA[k].tab + '</button>'; });
+  h += '</div><div class="seg pg-nav" role="group" aria-label="Sahifa">';
+  [0, 1].forEach(function (i) { h += '<button type="button" data-pg="' + i + '" aria-pressed="' + (i === page) + '">' + (i + 1) + '-bet</button>'; });
+  h += '</div></div><div class="pages">' + sheet(d, 0) + sheet(d, 1) + '</div>';
+  h += '<p class="note">Namunada haqiqiy sahifalardan tanlangan qatorlar ko‘rsatilgan; to‘liq sahifada qatorlar ancha ko‘p.</p></div>';
+  el.innerHTML = h;
+  el.querySelectorAll(".sheet").forEach(function (s) { s.classList.toggle("on", +s.getAttribute("data-p") === page); });
+  el.setAttribute("data-key", key); el.setAttribute("data-page", page);
+}
+function wire(el, onKey) {
+  el.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b || !el.contains(b)) return;
+    var key = el.getAttribute("data-key"), page = +el.getAttribute("data-page");
+    if (b.hasAttribute("data-m")) { key = b.getAttribute("data-m"); if (onKey) onKey(key); mount(el, key, page); }
+    else if (b.hasAttribute("data-pg")) { mount(el, key, +b.getAttribute("data-pg")); }
+  });
+}
+(function () {
+  document.querySelectorAll("[data-price]").forEach(function (el) { el.textContent = CONFIG.prices[el.getAttribute("data-price")] || ""; });
+  document.querySelectorAll("[data-key] .buy, .bundle .buy").forEach(function (a) { a.href = buyHref(a.closest("[data-key]").getAttribute("data-key")); });
+
+  var inl = document.getElementById("inline"); mount(inl, "1", 0); wire(inl);
+
+  var dlg = document.getElementById("dlg"), body = document.getElementById("dbody");
+  function setBuy(k) {
+    document.getElementById("dbuy").href = buyHref(k);
+    document.getElementById("dprice").textContent = DATA[k].tab + " · " + CONFIG.prices[k];
+    document.getElementById("dlgt").textContent = DATA[k].tab + ": namuna ko‘rinishi";
+  }
+  wire(body, setBuy);
+  document.querySelectorAll("[data-open]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var k = b.getAttribute("data-open"); mount(body, k, 0); setBuy(k);
+      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+    });
+  });
+  document.getElementById("dx").addEventListener("click", function () { dlg.close(); });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+})();
+</script>
+</body>
+</html>
