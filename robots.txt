@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://oxford-tarjima.awacademy.workers.dev/sitemap.xml
